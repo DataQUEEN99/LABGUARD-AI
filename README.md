@@ -1,8 +1,8 @@
-# 🛡️ LABGUARD AI
+#  LABGUARD AI
 
 **Intelligent Computer Vision System for Automated PPE Detection and Laboratory Safety Monitoring**
 
-> **⚠️ Prototype Disclaimer:** LABGUARD AI is a research and engineering prototype — **NOT** a certified safety compliance system. Undetected PPE does **not** prove a safety violation (items may be occluded, small, blurry, out of view, or missed due to class imbalance and domain shift).
+> ** Prototype Disclaimer:** LABGUARD AI is a research and engineering prototype — **NOT** a certified safety compliance system. Undetected PPE does **not** prove a safety violation (items may be occluded, small, blurry, out of view, or missed due to class imbalance and domain shift).
 
 ---
 
