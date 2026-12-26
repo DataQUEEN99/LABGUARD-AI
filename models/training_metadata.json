@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-12-26T06:46:50+00:00",
+  "ended_utc": "2026-12-26T07:00:08+00:00",
+  "duration_sec": 798.1,
+  "device": "cpu",
+  "base_weights": "yolov8n.pt",
+  "data_yaml": "data\\processed\\sh17_yolo_cpu_subset\\data.yaml",
+  "subset_mode": true,
+  "train_limit": 500,
+  "val_limit": 200,
+  "epochs": 6,
+  "imgsz": 320,
+  "batch": 8,
+  "workers": 0,
+  "seed": 42,
+  "save_dir": "C:\\Users\\khush\\Desktop\\LABGUARD_AI\\reports\\training\\yolov8n_sh17_baseline",
+  "best_weights": "models\\best.pt",
+  "last_weights": "models\\last.pt",
+  "test_split_used_during_training": false
+}

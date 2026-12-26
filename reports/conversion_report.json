@@ -1,0 +1,244 @@
+{
+  "generated_at_utc": "2026-12-26T06:31:04+00:00",
+  "source_dir": "data/raw/SH17/SH17-dataset-1",
+  "output_dir": "data/processed/sh17_yolo",
+  "mapping_used": {
+    "0": {
+      "canonical_id": 0,
+      "canonical_name": "person"
+    },
+    "1": {
+      "canonical_id": 1,
+      "canonical_name": "ear"
+    },
+    "2": {
+      "canonical_id": 10,
+      "canonical_name": "helmet"
+    },
+    "3": {
+      "canonical_id": 11,
+      "canonical_name": "hands"
+    },
+    "4": {
+      "canonical_id": 12,
+      "canonical_name": "head"
+    },
+    "5": {
+      "canonical_id": 13,
+      "canonical_name": "medical-suit"
+    },
+    "6": {
+      "canonical_id": 14,
+      "canonical_name": "shoes"
+    },
+    "7": {
+      "canonical_id": 15,
+      "canonical_name": "safety-suit"
+    },
+    "8": {
+      "canonical_id": 16,
+      "canonical_name": "safety-vest"
+    },
+    "9": {
+      "canonical_id": 2,
+      "canonical_name": "ear-mufs"
+    },
+    "10": {
+      "canonical_id": 3,
+      "canonical_name": "face"
+    },
+    "11": {
+      "canonical_id": 4,
+      "canonical_name": "face-guard"
+    },
+    "12": {
+      "canonical_id": 5,
+      "canonical_name": "face-mask"
+    },
+    "13": {
+      "canonical_id": 6,
+      "canonical_name": "foot"
+    },
+    "14": {
+      "canonical_id": 7,
+      "canonical_name": "tool"
+    },
+    "15": {
+      "canonical_id": 8,
+      "canonical_name": "glasses"
+    },
+    "16": {
+      "canonical_id": 9,
+      "canonical_name": "gloves"
+    }
+  },
+  "splits": {
+    "train": {
+      "images_copied": 5670,
+      "labels_written": 5670,
+      "instances_written": 53237,
+      "dropped_supercategory": 0,
+      "dropped_non_positive": 0,
+      "invalid_boxes": 0,
+      "missing_source_images": 0,
+      "image_label_mismatches": 0,
+      "class_counts": {
+        "0": 9477,
+        "1": 5450,
+        "2": 243,
+        "3": 6271,
+        "4": 98,
+        "5": 478,
+        "6": 530,
+        "7": 3396,
+        "8": 1422,
+        "9": 1943,
+        "10": 673,
+        "11": 11131,
+        "12": 8266,
+        "13": 118,
+        "14": 3247,
+        "15": 150,
+        "16": 344
+      }
+    },
+    "valid": {
+      "images_copied": 1619,
+      "labels_written": 1619,
+      "instances_written": 15004,
+      "dropped_supercategory": 0,
+      "dropped_non_positive": 0,
+      "invalid_boxes": 0,
+      "missing_source_images": 0,
+      "image_label_mismatches": 0,
+      "class_counts": {
+        "0": 2789,
+        "1": 1527,
+        "2": 58,
+        "3": 1824,
+        "4": 27,
+        "5": 107,
+        "6": 158,
+        "7": 811,
+        "8": 349,
+        "9": 553,
+        "10": 172,
+        "11": 3163,
+        "12": 2391,
+        "13": 24,
+        "14": 871,
+        "15": 54,
+        "16": 126
+      }
+    },
+    "test": {
+      "images_copied": 810,
+      "labels_written": 810,
+      "instances_written": 7752,
+      "dropped_supercategory": 0,
+      "dropped_non_positive": 0,
+      "invalid_boxes": 0,
+      "missing_source_images": 0,
+      "image_label_mismatches": 0,
+      "class_counts": {
+        "0": 1536,
+        "1": 753,
+        "2": 17,
+        "3": 855,
+        "4": 9,
+        "5": 85,
+        "6": 71,
+        "7": 440,
+        "8": 174,
+        "9": 294,
+        "10": 82,
+        "11": 1555,
+        "12": 1328,
+        "13": 15,
+        "14": 442,
+        "15": 36,
+        "16": 60
+      }
+    }
+  },
+  "totals": {
+    "images_copied": 8099,
+    "labels_written": 8099,
+    "instances_written": 75993,
+    "dropped_supercategory": 0,
+    "dropped_non_positive": 0,
+    "invalid_boxes": 0,
+    "missing_source_images": 0,
+    "image_label_mismatches": 0
+  },
+  "class_counts_total": {
+    "0": {
+      "name": "person",
+      "count": 13802
+    },
+    "1": {
+      "name": "ear",
+      "count": 7730
+    },
+    "2": {
+      "name": "ear-mufs",
+      "count": 318
+    },
+    "3": {
+      "name": "face",
+      "count": 8950
+    },
+    "4": {
+      "name": "face-guard",
+      "count": 134
+    },
+    "5": {
+      "name": "face-mask",
+      "count": 670
+    },
+    "6": {
+      "name": "foot",
+      "count": 759
+    },
+    "7": {
+      "name": "tool",
+      "count": 4647
+    },
+    "8": {
+      "name": "glasses",
+      "count": 1945
+    },
+    "9": {
+      "name": "gloves",
+      "count": 2790
+    },
+    "10": {
+      "name": "helmet",
+      "count": 927
+    },
+    "11": {
+      "name": "hands",
+      "count": 15849
+    },
+    "12": {
+      "name": "head",
+      "count": 11985
+    },
+    "13": {
+      "name": "medical-suit",
+      "count": 157
+    },
+    "14": {
+      "name": "shoes",
+      "count": 4560
+    },
+    "15": {
+      "name": "safety-suit",
+      "count": 240
+    },
+    "16": {
+      "name": "safety-vest",
+      "count": 530
+    }
+  }
+}

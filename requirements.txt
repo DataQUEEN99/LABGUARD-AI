@@ -1,0 +1,12 @@
+# LABGUARD AI — Project Dependencies (Python 3.12+)
+# Note: For CPU-only machines, install PyTorch CPU wheels first to reduce download & RAM size:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+Pillow>=10.0.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+pandas>=2.2.0
+PyYAML>=6.0.1
+matplotlib>=3.9.0
+streamlit>=1.40.0
+pytest>=8.3.0
